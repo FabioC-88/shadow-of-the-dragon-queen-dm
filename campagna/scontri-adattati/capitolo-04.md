@@ -560,7 +560,8 @@ removed from the fight for the rest of the session.
 ACTIONS
 Possession (Recharge 6): one Humanoid Caradoc can see within 5 ft must succeed on
 a DC 16 Charisma save or be possessed by him — see original stat block for full text.
-Withering Touch: +8 to hit, reach 5 ft — 27 (6d8) necrotic.
+Multiattack: two Withering Touch attacks.
+Withering Touch: +8 to hit, reach 5 ft — 16 (2d10+5) necrotic.
 
 BONUS ACTION — Change of Scene
 Once per turn, becomes invisible until the start of his next turn or until he hits
@@ -582,7 +583,7 @@ VILLAIN ACTIONS (one per round, after an enemy's turn; each usable once)
    cerca disperatamente un nuovo corpo in cui saltare piuttosto che essere distrutto.
 ```
 
-**[Correzione]** Caradoc è **CR 8** nel manuale ufficiale, non ~CR5 come nella prima stesura — sottodimensionato rispetto all'originale, il che andava contro l'obiettivo di una campagna difficile. HP 75→150, AC 13→14, CHA +4→+5 (DC Possession 15→16), Withering Touch +6/21(6d6)→+8/27(6d8). Il design delle Villain Actions e il tono del testo restano gli stessi: il salto è tutto nei numeri, non nel personaggio.
+**[Correzione]** Caradoc è **CR 8** nel manuale ufficiale, non ~CR5 come nella prima stesura — sottodimensionato rispetto all'originale, il che andava contro l'obiettivo di una campagna difficile. HP 75→150, AC 13→14, CHA +4→+5 (DC Possession 15→16), Withering Touch +6/21(6d6)→+8, due tocchi da 16 (2d10+5). Il design delle Villain Actions e il tono del testo restano gli stessi: il salto è tutto nei numeri, non nel personaggio.
 
 **Testo da leggere (boss di capitolo — testo + Aggiunta atmosferica):**
 

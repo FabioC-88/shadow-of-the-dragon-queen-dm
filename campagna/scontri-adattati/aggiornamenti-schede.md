@@ -98,6 +98,7 @@ Elenco **delle sole differenze** da applicare a ogni scheda (su Foundry si modif
 
 ### 12. Caradoc — forma spettrale (S07-S08, Fase 2)
 - **PF:** invariati (150, sopra la mediana del CR 8).
+- **Tocco Avvizzente (Withering Touch):** Multiattacco da **due** tocchi, +8 a colpire, **16 (2d10+5) danni necrotici** ciascuno (32 a round).
 - **BA — Cambio di Scena (Change of Scene).** Una volta per turno diventa Invisibile fino all'inizio del suo turno successivo o finché non colpisce con un attacco.
 - **Reaction — Applausi a Comando (Applause on Command).** Quando una creatura lo manca con un attacco, supera un TS Saggezza CD 16 o è Spaventata da lui fino alla fine del suo turno successivo.
 - **Villain Actions:**
