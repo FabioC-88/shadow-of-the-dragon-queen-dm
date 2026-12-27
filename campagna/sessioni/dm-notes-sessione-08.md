@@ -24,7 +24,7 @@
 - **Fiamme Cataclismiche.** Le fiamme violacee che riempiono le catacombe sono illusorie: emettono luce fioca ma nessun calore, e non danneggiano chi le tocca.
 - **Soffitti.** 4,5 m di altezza in tutte le camere.
 - **Porte.** Porte di pietra: si aprono solo con una Forza combinata di 20 o superiore.
-- **Visioni di Fuoco.** Ad ogni nuova camera, para frasa la prossima scena di questa lista (in ordine fisso, una per camera, indipendentemente da quale):
+- **Visioni di Fuoco.** A ogni nuova camera, dopo la descrizione della stanza, leggi la prossima scena di questa lista (in ordine fisso, una per camera, indipendentemente da quale). I testi da leggere sono subito sotto, in «Testi — Le Visioni di Fuoco»:
   1. **L'Incontro.** Un Cavaliere di Solamnia salva un gruppo di viaggiatori elfi da predoni ogre. Una donna elfa cade tra le sue braccia. Alle sue spalle, la sagoma di una donna umana si volta e svanisce.
   2. **Disonorato.** Il cavaliere della visione precedente viene espulso da un gruppo di altri cavalieri. La scena sfuma in un matrimonio tra il cavaliere e la donna elfa.
   3. **La Missione.** Il cavaliere riceve una visione da un raggio di luce divina. Mentre la moglie lo implora, indossa l'armatura, monta a cavallo e parte.
@@ -34,6 +34,26 @@
   Se i personaggi entrano in una camera dopo che tutte e cinque le visioni sono già andate in scena, volti scheletrici li fissano dalle fiamme, poi svaniscono. Un personaggio che ha già superato la prova di Storia su Caradoc/Lord Soth (Sessione 07) riconosce che queste scene riguardano la sua vicenda; altrimenti, dopo le prime due visioni, può ritentare **Intelligenza (Storia) CD 14** con vantaggio.
 
 - **Passaggi infranti.** In R2 e in R3, sezioni di muro sono state sfondate da Lord Soth per raggiungere direttamente R7. Un personaggio con il tratto Sensibilità alla Pietra (Stonecunning) riconosce che sono recenti; quello in R3 è inoltre pericolosamente instabile (vedi R3).
+
+### Testi — Le Visioni di Fuoco
+
+**1. L'Incontro**
+> Le fiamme si alzano e prendono forma. Un Cavaliere di Solamnia si getta contro una banda di ogre che ha assalito un gruppo di viaggiatori elfi, e li abbatte uno dopo l'altro. Quando cade l'ultimo predone, una donna elfa si abbandona tra le sue braccia. Alle spalle del cavaliere, la sagoma di una donna umana si volta e svanisce.
+
+**2. Disonorato**
+> Nel fuoco ricompare il cavaliere, in piedi davanti ad altri cavalieri schierati. Uno alla volta gli voltano le spalle, finché l'ultimo gli indica la porta. Le figure si sciolgono nelle fiamme e al loro posto prende forma un matrimonio, in cui il cavaliere tiene per mano la donna elfa che aveva salvato.
+
+**3. La Missione**
+> Un raggio di luce scende dall'alto sul cavaliere, che cade in ginocchio e resta in ascolto. Quando si rialza, la moglie elfa gli afferra un braccio e lo implora, ma lui indossa l'armatura, monta a cavallo e parte. Lei lo segue con lo sguardo finché le fiamme non la cancellano.
+
+**4. La Distrazione**
+> Il cavaliere ferma il cavallo davanti a un gruppo di donne elfe, le stesse che viaggiavano con sua moglie il giorno in cui la salvò dagli ogre. Ridono di lui e gli indicano la strada da cui è venuto. Il cavaliere sguaina la spada e le uccide tutte, poi volta il cavallo e torna indietro al galoppo, con il volto stravolto dalla rabbia.
+
+**5. Lo Scontro**
+> Il cavaliere è di nuovo a casa, davanti alla moglie. Lei alza le mani, ma la spada cala lo stesso, mentre intorno a loro le mura si spaccano e tutto comincia a bruciare. Il fuoco avvolge anche lui, che però non cade. L'armatura si fonde con il suo corpo e nelle orbite si accendono due fiamme, poi la figura solleva la testa e resta immobile tra le rovine.
+
+**Dalla camera successiva, quando le cinque visioni sono finite**
+> Dalle fiamme affiorano volti scheletrici che vi fissano con un ghigno, poi svaniscono.
 
 ---
 
@@ -62,9 +82,9 @@
 
 Le quattro statue raffigurano storici leader dei Cavalieri di Solamnia; la quinta ritrae **Kiri-Jolith**, il dio dall'aspetto di bisonte, patrono dell'onore e della guerra. Un chierico di Kiri-Jolith, o un personaggio che supera una prova di **Intelligenza (Religione) CD 14**, la riconosce immediatamente.
 
-Le fiamme che avvolgono la sala sono il Fuoco Cataclismico (vedi "Note strutturali" sopra). Non appena i personaggi entrano, va in scena la prima Visione di Fuoco: **L'Incontro**.
+Le fiamme che avvolgono la sala sono il Fuoco Cataclismico (vedi "Note strutturali" sopra). Non appena i personaggi entrano, va in scena la prima Visione di Fuoco: **L'Incontro** (leggi il testo 1 in «Testi — Le Visioni di Fuoco»).
 
-*[NOTA DM — riservata] Questa è la prima delle cinque visioni — para frasala con calma, senza fretta: è il primo indizio visivo che qualcosa di più grande di un semplice inseguimento sta accadendo in queste catacombe. Non serve spiegare nulla ancora; lascia che il tavolo osservi in silenzio.*
+*[NOTA DM — riservata] Questa è la prima delle cinque visioni — leggila con calma, senza fretta: è il primo indizio visivo che qualcosa di più grande di un semplice inseguimento sta accadendo in queste catacombe. Non serve spiegare nulla ancora; lascia che il tavolo osservi in silenzio.*
 
 ---
 
@@ -84,7 +104,7 @@ Le fiamme che avvolgono la sala sono il Fuoco Cataclismico (vedi "Note struttura
 *[Aggiunta atmosferica]:*
 > *Il tessuto che avvolge i corpi ha perso ogni colore, sbiadito da tre secoli di oscurità. Eppure, in quella luce viola, sembra ancora muoversi — un'illusione del fuoco, vi dite. Solo un'illusione.*
 
-Non appena i personaggi entrano, va in scena la seconda Visione di Fuoco: **Disonorato**.
+Non appena i personaggi entrano, va in scena la seconda Visione di Fuoco: **Disonorato** (leggi il testo 2 in «Testi — Le Visioni di Fuoco»).
 
 ***Nicchie Funerarie.*** Quindici Cavalieri di Solamnia dimenticati sono sepolti qui, ciascuno con la propria armatura a piastre ormai arrugginita e la propria spada lunga. Se una qualsiasi delle salme viene disturbata, **due wraith** dall'aspetto di spettrali Cavalieri di Solamnia emergono dalle cripte e attaccano (vedi statistiche sotto). I wraith svaniscono se un personaggio restituisce qualunque oggetto sottratto e pronuncia delle scuse sincere.
 
@@ -132,7 +152,7 @@ Assorbimento Vitale. Attacco con incantesimo in mischia: +6 al colpire, portata 
 *[Aggiunta atmosferica]:*
 > *I mosaici mostrano fabbri al lavoro con un orgoglio quasi religioso — martelli sollevati, scintille che paiono ancora volare nella luce viola. È il ritratto di un'epoca che credeva che l'acciaio, forgiato bene, potesse essere sacro quanto una preghiera.*
 
-Non appena i personaggi entrano, va in scena la terza Visione di Fuoco: **La Missione**.
+Non appena i personaggi entrano, va in scena la terza Visione di Fuoco: **La Missione** (leggi il testo 3 in «Testi — Le Visioni di Fuoco»).
 
 ***Tombe Sigillate.*** Le due tombe qui commemorano onorati armaioli solamnici. Le loro sepolture sono sigillate da sbarre di ferro — oggetti di taglia Media con CA 19, 20 punti ferita, e immunità ai danni veleno e psichici.
 
@@ -164,7 +184,7 @@ Non appena i personaggi entrano, va in scena la terza Visione di Fuoco: **La Mis
 *[Aggiunta atmosferica]:*
 > *I cavalli dei mosaici sembrano ancora in corsa, immortalati a metà di un balzo che non finirà mai. Sotto la statua del cavallo impennato, qualcosa nella polvere si muove — non il fuoco, questa volta.*
 
-Non appena i personaggi entrano, va in scena la quarta Visione di Fuoco: **La Distrazione**. Dopo che la scena si conclude, **due cavalli scheletrici** si manifestano all'estremità occidentale della sala. Sono i resti degli eroici destrieri da guerra **Xheriev** e **Steelwind**, e attaccano (vedi statistiche sotto). Tuttavia, se un personaggio indossa l'armatura di un Cavaliere di Solamnia, o supera una prova di **Saggezza (Addestrare Animali) CD 16**, gli scheletri si fermano, si inchinano, e svaniscono. Quel personaggio ottiene allora il seguente dono (un tipo di *dono sovrannaturale* descritto nella Guida del Dungeon Master):
+Non appena i personaggi entrano, va in scena la quarta Visione di Fuoco: **La Distrazione** (leggi il testo 4 in «Testi — Le Visioni di Fuoco»). Dopo che la scena si conclude, **due cavalli scheletrici** si manifestano all'estremità occidentale della sala. Sono i resti degli eroici destrieri da guerra **Xheriev** e **Steelwind**, e attaccano (vedi statistiche sotto). Tuttavia, se un personaggio indossa l'armatura di un Cavaliere di Solamnia, o supera una prova di **Saggezza (Addestrare Animali) CD 16**, gli scheletri si fermano, si inchinano, e svaniscono. Quel personaggio ottiene allora il seguente dono (un tipo di *dono sovrannaturale* descritto nella Guida del Dungeon Master):
 
 > **Favore del Destriero Eroico** *(charm)* — [TODO: verificare il testo meccanico completo sul manuale; l'estratto disponibile elenca solo il nome del dono. In assenza del testo ufficiale, un'interpretazione ragionevole: una volta al giorno, il personaggio può evocare mentalmente lo spirito di un destriero da guerra per un singolo atto di soccorso — ad esempio comparire per un turno e permettere una cavalcata d'emergenza, o intervenire con un attacco di zoccoli in difesa del personaggio.]
 
@@ -202,7 +222,7 @@ Zoccoli. +6 al colpire, portata 1,5 m. Colpito: 11 (2d6+4) contundenti.
 *[Aggiunta atmosferica]:*
 > *Centinaia di nomi, incisi con la stessa cura ovunque — nessuno più grande degli altri. Chiunque li abbia scolpiti credeva, evidentemente, che la morte in battaglia rendesse tutti uguali.*
 
-Non appena i personaggi entrano, va in scena la quinta e ultima Visione di Fuoco: **Lo Scontro** — la scena in cui il cavaliere uccide la propria moglie mentre il mondo brucia intorno a lui, la sua armatura si fonde al corpo, e diventa una figura terrificante e senza morte.
+Non appena i personaggi entrano, va in scena la quinta e ultima Visione di Fuoco: **Lo Scontro** (leggi il testo 5 in «Testi — Le Visioni di Fuoco») — la scena in cui il cavaliere uccide la propria moglie mentre il mondo brucia intorno a lui, la sua armatura si fonde al corpo, e diventa una figura terrificante e senza morte.
 
 *[NOTA DM — riservata] **Questa è la visione-chiave della sessione.** Gioca la scena con lentezza cerimoniale: è letteralmente l'origine di Lord Soth, mostrata in fiamme illusorie senza che nessun PNG debba spiegarla a voce. Lascia che il tavolo assista in silenzio prima di procedere con qualunque altra interazione. Se tutte e cinque le visioni non sono ancora state mostrate a questo punto (party che ha preso scorciatoie), sposta questa e le rimanenti su R7 come indicato nelle "Note strutturali".*
 
@@ -223,13 +243,33 @@ Questo spirito era tra i cavalieri che viaggiarono con il Cavaliere Sarlamir. Se
 
 ### Testo — Il Racconto del Cavaliere Jandin
 
-- **La Maledizione del Cavaliere Sarlamir.** Tra i morti sepolti sotto il Castello di Kalaman giace il corpo del Cavaliere Zanas Sarlamir, rispettato cavaliere dell'Ordine della Corona. Anni prima del Cataclisma, Sarlamir ricevette una missione divina dal dio Paladine: nell'est, il Kingpriest di Istar aveva creato una meraviglia magica — una città volante (dettagliata nel Cap. 6) — infuriando i draghi metallici a lungo nascosti su Krynn. Paladine incaricò Sarlamir di raggiungere la città, placare la furia dei draghi, e convincere il Kingpriest a farla atterrare. Sarlamir accettò — ma, prudente, portò con sé il tesoro più grande della propria famiglia: un'antica *dragonlance*.
-- Sarlamir e i suoi compagni cavalieri raggiunsero la città volante e si trovarono davanti a un volo di draghi metallici, giustamente furiosi. Quando il Kingpriest rifiutò di far atterrare la città, i draghi rifiutarono di andarsene. Mentre il conflitto degenerava, Sarlamir usò la propria dragonlance per uccidere il capo dei draghi, il drago d'oro **Karavarix**. Non appena il sangue di Karavarix toccò l'arma, questa si arrugginì nella mano di Sarlamir. I draghi attaccarono, uccidendo Sarlamir e facendo precipitare la città volante.
+- **La Maledizione del Cavaliere Sarlamir.** Tra i morti sepolti sotto il Castello di Kalaman giace il corpo del Cavaliere Zanas Sarlamir, rispettato cavaliere dell'Ordine della Corona. Anni prima del Cataclisma, Sarlamir ricevette una missione divina dal dio Paladine: nell'est, il Principe dei Sacerdoti di Istar (*Kingpriest*) aveva creato una meraviglia magica — una città volante (dettagliata nel Cap. 6) — infuriando i draghi metallici a lungo nascosti su Krynn. Paladine incaricò Sarlamir di raggiungere la città, placare la furia dei draghi, e convincere il Principe dei Sacerdoti a farla atterrare. Sarlamir accettò — ma, prudente, portò con sé il tesoro più grande della propria famiglia: un'antica *dragonlance*.
+- Sarlamir e i suoi compagni cavalieri raggiunsero la città volante e si trovarono davanti a un volo di draghi metallici, giustamente furiosi. Quando il Principe dei Sacerdoti rifiutò di far atterrare la città, i draghi rifiutarono di andarsene. Mentre il conflitto degenerava, Sarlamir usò la propria dragonlance per uccidere il capo dei draghi, il drago d'oro **Karavarix**. Non appena il sangue di Karavarix toccò l'arma, questa si arrugginì nella mano di Sarlamir. I draghi attaccarono, uccidendo Sarlamir e facendo precipitare la città volante.
 - Una manciata di cavalieri fedeli a Sarlamir fuggì, portando con sé il suo corpo e la dragonlance maledetta, sepolti poi qui sotto Kalaman.
 - **Quando Jandin riportò il corpo di Sarlamir a Kalaman, mentì**, riferendo che Sarlamir era morto difendendo la gente da draghi malvagi in tumulto. Sarlamir fu sepolto come un eroe.
 - Jandin se ne pente, sapendo che la disobbedienza e le azioni di Sarlamir contribuirono alla disgrazia degli dèi — e in ultima analisi al Cataclisma stesso. Si crede complice del disonore del proprio compagno cavaliere.
 - **Chiede ai personaggi di prendere l'arma sepolta con Sarlamir** nella prossima camera. Forse, nelle loro mani, può trovare redenzione e il favore degli dèi.
 - Le fiamme che bruciano tra le tombe sono fuoco del Cataclisma. Un tempo erano confinate alla tomba di Sarlamir, ma ora dilagano senza controllo. Jandin non sa perché (ignora la presenza di Lord Soth).
+
+**Da recitare** — Jandin *(pacata, senza cercare scuse; fermati tra un blocco e l'altro se i giocatori fanno domande)*:
+
+**Chi è:**
+> *"Sono il Cavaliere Jandin, dell'Ordine della Spada, e sono morta durante il Cataclisma. Ho servito in questo castello, e ho viaggiato con l'uomo sepolto nella prossima sala, Zanas Sarlamir, Cavaliere della Corona."*
+
+**La missione di Sarlamir:**
+> *"Anni prima del Cataclisma, Paladine parlò a Sarlamir. Gli disse che a est il Principe dei Sacerdoti di Istar aveva creato una città capace di volare, e che questo aveva fatto infuriare i draghi metallici, che da molto tempo vivevano nascosti. Sarlamir doveva raggiungere la città, placare i draghi e convincere il Principe dei Sacerdoti a riportarla a terra. Accettò, ma temeva di non farcela, e così portò con sé il tesoro più grande della sua famiglia, un'antica dragonlance."*
+
+**La morte di Karavarix:**
+> *"Io ero con lui quando arrivammo alla città e ci trovammo davanti i draghi, furiosi, e con ragione. Il Principe dei Sacerdoti rifiutò di far scendere la città, e i draghi rifiutarono di andarsene. Quando la situazione precipitò, Sarlamir usò la dragonlance per uccidere il loro capo, il drago d'oro Karavarix. Appena il sangue del drago la toccò, la lancia gli si arrugginì in mano. Gli altri draghi ci attaccarono, uccisero Sarlamir e fecero precipitare la città."*
+
+**La bugia:**
+> *"Fuggimmo in pochi, con il suo corpo e con quello che restava della lancia, e li portammo qui a Kalaman. A chi mi chiese com'era morto risposi che aveva difeso la gente da draghi malvagi, e così lo seppellirono come un eroe. Invece aveva disobbedito a Paladine, e quello che fece quel giorno contribuì ad allontanare gli dèi da noi, fino al Cataclisma. Io lo sapevo e non l'ho detto a nessuno, quindi quella colpa è anche mia."*
+
+**Le fiamme:**
+> *"Questo è il fuoco del Cataclisma. Un tempo bruciava soltanto nella tomba di Sarlamir, adesso invece è dappertutto, e io non so perché."*
+
+**La richiesta:**
+> *"Nella prossima sala, insieme a Sarlamir, è sepolta la sua arma. Vi chiedo di prenderla e di portarla con voi, perché forse nelle vostre mani potrà riscattarsi e ritrovare il favore degli dèi. Vi auguro buona fortuna."*
 
 Dopo aver condiviso queste informazioni, Cavaliere Jandin augura fortuna ai personaggi e svanisce.
 
@@ -293,6 +333,13 @@ Sarlamir parla mentre attacca, lasciando chiaro che è costretto dalla magia di 
 - Il cavaliere maledetto, **Lord Soth**, chiama Sarlamir attraverso le fiamme infestate del Cataclisma.
 - **Lord Soth** comanda a Sarlamir di uccidere chiunque si opponga a lui.
 - Soth chiama Sarlamir a seguirlo a nord — di ritorno al luogo del proprio disonore, il luogo nelle Terre Desolate del Nord che Soth chiama **la Città dei Nomi Perduti**.
+
+**Da recitare** — Sarlamir *(voce cava, una battuta per round)*:
+> **Quando emerge:** *"Il cavaliere maledetto mi chiama attraverso le fiamme del Cataclisma. Lord Soth mi chiama, e io devo rispondere."*
+>
+> **Mentre combatte:** *"Mi ha ordinato di uccidere chiunque si opponga a lui, e la mia mano non mi obbedisce più."*
+>
+> **Quando cade:** *"Vuole che lo segua a nord, nelle Terre Desolate, dove ho perduto il mio onore. Lui la chiama... la Città dei Nomi Perduti."*
 
 Non appena Sarlamir viene sconfitto, le fiamme violacee intorno alla sua arma e nel resto delle catacombe si affievoliscono, poi svaniscono. Assicurati che Sarlamir menzioni la Città dei Nomi Perduti e le Terre Desolate del Nord, anche solo come un ultimo rantolo — i personaggi ne sapranno di più nel Capitolo 5.
 
