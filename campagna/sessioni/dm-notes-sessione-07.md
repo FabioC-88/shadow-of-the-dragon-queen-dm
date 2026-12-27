@@ -314,6 +314,9 @@ Un personaggio che supera una prova di **Intelligenza (Storia) CD 14** ricorda s
 - **Reputazione macchiata.** Il suo fallimento contribuì alla diffidenza diffusa verso i Cavalieri di Solamnia.
 - **Il castello maledetto.** La sorte di Soth è un mistero, ma la sua dimora, la **Rocca di Dargaard**, è nota come una rovina maledetta e infestata.
 
+**Da leggere** a chi supera la prova:
+> Il nome di Lord Soth compare nelle storie più cupe sui Cavalieri di Solamnia. Apparteneva all'Ordine della Rosa e governava la provincia di Nightlund quando si chiamava ancora Knightlund. Si racconta che gli dèi gli avessero offerto l'occasione di redimersi e di impedire il Cataclisma, ma Soth non portò a termine la sua missione e il Cataclisma avvenne. Anche per colpa sua, da allora, molti diffidano dei Cavalieri. Nessuno sa che fine abbia fatto, mentre della sua dimora, la Rocca di Dargaard, si dice che sia una rovina maledetta e infestata.
+
 **Attitudine PNG in questa scena:**
 - **Caradoc** — -3 Ostile, ma cordialissimo finché può prendere tempo.
 - **Durstan Rial** — +1 Cordiale appena rinviene. Confuso, grato.
