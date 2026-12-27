@@ -531,7 +531,7 @@ Trucchetti (a volontà): dardo infuocato, luce, mano magica, prestidigitazione
 
 ### Testo — Il Trono a Raggiera [BT-10]
 
-> Enormi finestre riempiono le pareti di questa stanza, offrendo una vista mozzafiato sulla Città dei Nomi Perduti. Passerelle ribassate corrono lungo tre pareti come palchi d'orchestra, mentre un dais al centro regge un trono ingioiellato il cui schienale è scolpito a raggiera, come i raggi del sole. Seduto sul trono è un uomo umano vestito di vesti color cremisi, che indossa una corona recante il simbolo della Regina dei Draghi.
+> Enormi finestre riempiono le pareti di questa stanza, offrendo una vista mozzafiato sulla Città dei Nomi Perduti. Passerelle ribassate corrono lungo tre pareti come palchi d'orchestra, mentre una pedana al centro regge un trono ingioiellato il cui schienale è scolpito a raggiera, come i raggi del sole. Seduto sul trono è un uomo umano vestito di vesti color cremisi, che indossa una corona recante il simbolo della Regina dei Draghi.
 
 *[Aggiunta atmosferica]:*
 > *La vista oltre le finestre toglie il fiato — le rovine di Onyari si estendono in ogni direzione, un mosaico di macerie e memoria sospeso nel nulla. Ma è l'uomo sul trono a catturare davvero lo sguardo: siede con una compostezza che non appartiene del tutto a un mortale, le dita posate sul bracciolo ingioiellato con la calma di chi ha già vinto, molto prima che la battaglia cominci.*
@@ -680,7 +680,7 @@ Soffio di Fulmine (Ricarica 5–6). Belephaion esala un fulmine lungo una linea 
 - **BT-07:** T7 — Comunicazioni. Le tre sedie e le consolle annerite e scintillanti. Dettagli preservati (tre sedie, consolle ovest/sud, scintille, porte nord/est).
 - **BT-08:** T8 — Navigazione. Il grande tavolo con l'illusione tridimensionale del territorio. Dettagli preservati (tavolo centrale, porta nord, illusione 3D del territorio roccioso).
 - **BT-09:** T9 — Sala di Scrutazione. I pannelli di cristallo con le immagini di tempeste e Kalaman. Dettagli preservati (pannelli-finestra, tre tempeste, una Kalaman, scrivanie e consolle, piattaforma rialzata, porte nord/sud).
-- **BT-10:** T10 — Ponte. Prima vista di Belephaion sul trono, prima che si riveli. Dettagli preservati (finestre enormi, vista sulla città, passerelle su tre pareti, dais centrale, trono a raggiera, uomo in vesti cremisi, corona col simbolo della Regina dei Draghi).
+- **BT-10:** T10 — Ponte. Prima vista di Belephaion sul trono, prima che si riveli. Dettagli preservati (finestre enormi, vista sulla città, passerelle su tre pareti, pedana centrale, trono a raggiera, uomo in vesti cremisi, corona col simbolo della Regina dei Draghi).
 - **BT-11:** T10 — Belephaion parla ai personaggi ("Sembra che ci si sia finalmente occupati di Lohezet...") — trigger dell'attivazione del trono. Battuta integrale preservata, inclusa l'azione sul gioiello cremisi.
 - **BT-12:** T10 — Il trono pulsa, il pavimento sussulta, la città inizia a sollevarsi — momento di svolta meccanica e narrativa (attivazione dell'*elmo della citadel volante*). Dettagli preservati (gioielli pulsanti, pavimento che sussulta, torri che tremano, rovine che si sollevano).
 - **BT-13:** T10 — Testo dell'azione "Mutare Forma" di Belephaion (trasformazione in aquila/sacerdote/drago). Mantenuto in formato scheda/code block anziché blockquote per la sua natura meccanica (azione di stat block) — nessuna informazione meccanica omessa (forme disponibili, tratti mantenuti, condizioni di fine trasformazione).

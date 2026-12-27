@@ -25,7 +25,7 @@
 
 *Leggi o parafrasa ai giocatori, a continuazione diretta e immediata della chiusura della Sessione 20 — senza stacco di scena. Belephaion giace morto (o comunque sconfitto) ai piedi del trono a raggiera; il pavimento sussultava già quando la sessione precedente si è chiusa.*
 
-> Il corpo di Belephaion — se di corpo si può ancora parlare, ora che la menzogna della sua pelle umana si è squarciata rivelando scaglie blu-acciaio — giace immobile sul dais. I due draconiani bozak che lo assistevano sono fuggiti o caduti con lui. Ma il trono a raggiera non ha smesso di pulsare. Anzi: senza più nessuno sintonizzato a contenerne la furia, i suoi gioielli cremisi bruciano ora di una luce sempre più intensa, sempre più incontrollata.
+> Il corpo di Belephaion — se di corpo si può ancora parlare, ora che la menzogna della sua pelle umana si è squarciata rivelando scaglie blu-acciaio — giace immobile sulla pedana. I due draconiani bozak che lo assistevano sono fuggiti o caduti con lui. Ma il trono a raggiera non ha smesso di pulsare. Anzi: senza più nessuno sintonizzato a contenerne la furia, i suoi gioielli cremisi bruciano ora di una luce sempre più intensa, sempre più incontrollata.
 >
 > Sotto i vostri piedi, l'intera torre trema. Non è più un sussulto isolato. È un respiro lungo, profondo, come se qualcosa di enorme si stesse finalmente svegliando dopo trecento anni di sonno forzato — e non fosse affatto contento di essere stato svegliato in questo modo, a metà, da un dispositivo danneggiato che non sa più come fermarsi.
 

@@ -297,16 +297,16 @@ Questo è il **culmine della sessione**: la camera dove Lord Soth ha appena comp
 *[Aggiunta atmosferica]:*
 > *Il braciere vuoto, al centro, sembra il punto più freddo della stanza — un'assenza precisa in mezzo a tutte quelle fiamme innaturali, come se qualcosa fosse stato preso da lì solo pochi istanti prima del vostro arrivo.*
 
-### Testo — Il Dais in Fiamme [BT-08]
+### Testo — La Pedana in Fiamme [BT-08]
 
-> All'estremità opposta della tomba, un dais fiammeggiante regge un sarcofago scolpito con l'immagine di un cavaliere. Una scultura a grandezza naturale di un drago morto, trafitto da una lancia, si avvolge intorno al sarcofago.
+> All'estremità opposta della tomba, una pedana avvolta dalle fiamme regge un sarcofago scolpito con l'immagine di un cavaliere. Una scultura a grandezza naturale di un drago morto, trafitto da una lancia, si avvolge intorno al sarcofago.
 
 *[Aggiunta atmosferica]:*
 > *Il drago scolpito ha gli occhi aperti — un dettaglio che nessun artigiano avrebbe scelto per un monumento funebre. È come se l'artista avesse voluto che continuasse a vedere, per sempre, l'arma che lo ha ucciso.*
 
 ### Testo — Qualcosa si Muove [BT-09]
 
-> Qualcosa dentro questo sarcofago si muove, sbattendo contro il coperchio, mentre le fiamme innaturali sul dais ardono con intensità selvaggia.
+> Qualcosa dentro questo sarcofago si muove, sbattendo contro il coperchio, mentre le fiamme innaturali sulla pedana ardono con intensità selvaggia.
 
 *[Aggiunta atmosferica]:*
 > *I colpi contro il coperchio hanno un ritmo — non il caos disperato di chi vuole uscire, ma qualcosa di più metodico. Come se ciò che è dentro stesse semplicemente aspettando che voi guardaste.*

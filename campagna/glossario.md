@@ -117,6 +117,7 @@ Fonte unica della terminologia italiana della campagna. **Ogni agente e ogni tes
 
 | Inglese | Italiano |
 |---|---|
+| dais | pedana *(f. sing.)* |
 | Orb of Dragonkind | Globo dei Draghi *(m. sing.)* |
 | Spawning Shard | Scheggia Generatrice *(f. sing.)* |
 | sea elves | elfi marini |
